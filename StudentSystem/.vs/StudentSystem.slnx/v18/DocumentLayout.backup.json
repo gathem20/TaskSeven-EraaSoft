@@ -3,40 +3,64 @@
   "WorkspaceRootPath": "E:\\projects\\dotnet\\New folder (6)\\StudentSystem\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{F2A3787F-6214-432B-8F52-ED6E366DCC87}|StudentSystem\\StudentSystem.csproj|e:\\projects\\dotnet\\new folder (6)\\studentsystem\\studentsystem\\data\\studentsystemcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F2A3787F-6214-432B-8F52-ED6E366DCC87}|StudentSystem\\StudentSystem.csproj|solutionrelative:studentsystem\\data\\studentsystemcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{27C16A29-D62C-849C-F878-3DD3B69A265C}|StudentSystem\\StudentSystem.csproj|e:\\projects\\dotnet\\new folder (6)\\studentsystem\\studentsystem\\models\\studentcourse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27C16A29-D62C-849C-F878-3DD3B69A265C}|StudentSystem\\StudentSystem.csproj|solutionrelative:studentsystem\\models\\studentcourse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\projects\\dotnet\\New folder (6)\\StudentSystem\\StudentSystem\\Migrations\\20261208155024_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:StudentSystem\\Migrations\\20261208155024_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{27C16A29-D62C-849C-F878-3DD3B69A265C}|StudentSystem\\StudentSystem.csproj|e:\\projects\\dotnet\\new folder (6)\\studentsystem\\studentsystem\\migrations\\20261208155024_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27C16A29-D62C-849C-F878-3DD3B69A265C}|StudentSystem\\StudentSystem.csproj|solutionrelative:studentsystem\\migrations\\20261208155024_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F2A3787F-6214-432B-8F52-ED6E366DCC87}|StudentSystem\\StudentSystem.csproj|e:\\projects\\dotnet\\new folder (6)\\studentsystem\\studentsystem\\models\\studentcourse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F2A3787F-6214-432B-8F52-ED6E366DCC87}|StudentSystem\\StudentSystem.csproj|solutionrelative:studentsystem\\models\\studentcourse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\gathem\\AppData\\Local\\Temp\\~vs3tlgbtbg.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|",
+      "UntitledItemName": "SQLQuery1.sql"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F2A3787F-6214-432B-8F52-ED6E366DCC87}|StudentSystem\\StudentSystem.csproj|e:\\projects\\dotnet\\new folder (6)\\studentsystem\\studentsystem\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F2A3787F-6214-432B-8F52-ED6E366DCC87}|StudentSystem\\StudentSystem.csproj|solutionrelative:studentsystem\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\gathem\\AppData\\Local\\Temp\\~vsmevorezm.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|",
+      "UntitledItemName": "SQLQuery2.sql"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F2A3787F-6214-432B-8F52-ED6E366DCC87}|StudentSystem\\StudentSystem.csproj|e:\\projects\\dotnet\\new folder (6)\\studentsystem\\studentsystem\\models\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F2A3787F-6214-432B-8F52-ED6E366DCC87}|StudentSystem\\StudentSystem.csproj|solutionrelative:studentsystem\\models\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{27C16A29-D62C-849C-F878-3DD3B69A265C}|StudentSystem\\StudentSystem.csproj|e:\\projects\\dotnet\\new folder (6)\\studentsystem\\studentsystem\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27C16A29-D62C-849C-F878-3DD3B69A265C}|StudentSystem\\StudentSystem.csproj|solutionrelative:studentsystem\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F2A3787F-6214-432B-8F52-ED6E366DCC87}|StudentSystem\\StudentSystem.csproj|e:\\projects\\dotnet\\new folder (6)\\studentsystem\\studentsystem\\models\\homework.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F2A3787F-6214-432B-8F52-ED6E366DCC87}|StudentSystem\\StudentSystem.csproj|solutionrelative:studentsystem\\models\\homework.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{27C16A29-D62C-849C-F878-3DD3B69A265C}|StudentSystem\\StudentSystem.csproj|e:\\projects\\dotnet\\new folder (6)\\studentsystem\\studentsystem\\models\\resource.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27C16A29-D62C-849C-F878-3DD3B69A265C}|StudentSystem\\StudentSystem.csproj|solutionrelative:studentsystem\\models\\resource.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F2A3787F-6214-432B-8F52-ED6E366DCC87}|StudentSystem\\StudentSystem.csproj|e:\\projects\\dotnet\\new folder (6)\\studentsystem\\studentsystem\\models\\resource.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F2A3787F-6214-432B-8F52-ED6E366DCC87}|StudentSystem\\StudentSystem.csproj|solutionrelative:studentsystem\\models\\resource.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{27C16A29-D62C-849C-F878-3DD3B69A265C}|StudentSystem\\StudentSystem.csproj|e:\\projects\\dotnet\\new folder (6)\\studentsystem\\studentsystem\\models\\homework.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27C16A29-D62C-849C-F878-3DD3B69A265C}|StudentSystem\\StudentSystem.csproj|solutionrelative:studentsystem\\models\\homework.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F2A3787F-6214-432B-8F52-ED6E366DCC87}|StudentSystem\\StudentSystem.csproj|e:\\projects\\dotnet\\new folder (6)\\studentsystem\\studentsystem\\enum\\enum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F2A3787F-6214-432B-8F52-ED6E366DCC87}|StudentSystem\\StudentSystem.csproj|solutionrelative:studentsystem\\enum\\enum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{27C16A29-D62C-849C-F878-3DD3B69A265C}|StudentSystem\\StudentSystem.csproj|e:\\projects\\dotnet\\new folder (6)\\studentsystem\\studentsystem\\models\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27C16A29-D62C-849C-F878-3DD3B69A265C}|StudentSystem\\StudentSystem.csproj|solutionrelative:studentsystem\\models\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F2A3787F-6214-432B-8F52-ED6E366DCC87}|StudentSystem\\StudentSystem.csproj|e:\\projects\\dotnet\\new folder (6)\\studentsystem\\studentsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F2A3787F-6214-432B-8F52-ED6E366DCC87}|StudentSystem\\StudentSystem.csproj|solutionrelative:studentsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{27C16A29-D62C-849C-F878-3DD3B69A265C}|StudentSystem\\StudentSystem.csproj|e:\\projects\\dotnet\\new folder (6)\\studentsystem\\studentsystem\\data\\studentsystemcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27C16A29-D62C-849C-F878-3DD3B69A265C}|StudentSystem\\StudentSystem.csproj|solutionrelative:studentsystem\\data\\studentsystemcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27C16A29-D62C-849C-F878-3DD3B69A265C}|StudentSystem\\StudentSystem.csproj|e:\\projects\\dotnet\\new folder (6)\\studentsystem\\studentsystem\\enum\\enum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27C16A29-D62C-849C-F878-3DD3B69A265C}|StudentSystem\\StudentSystem.csproj|solutionrelative:studentsystem\\enum\\enum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27C16A29-D62C-849C-F878-3DD3B69A265C}|StudentSystem\\StudentSystem.csproj|e:\\projects\\dotnet\\new folder (6)\\studentsystem\\studentsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27C16A29-D62C-849C-F878-3DD3B69A265C}|StudentSystem\\StudentSystem.csproj|solutionrelative:studentsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\gathem\\AppData\\Local\\Temp\\~vs3tlgbtbg.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame",
+      "UntitledItemName": "SQLQuery1.sql"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\gathem\\AppData\\Local\\Temp\\~vs3tlgbtbg.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|ResultFrame",
+      "UntitledItemName": "SQLQuery1.sql"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\gathem\\AppData\\Local\\Temp\\~vsmevorezm.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame",
+      "UntitledItemName": "SQLQuery2.sql"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\gathem\\AppData\\Local\\Temp\\~vsmevorezm.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|ResultFrame",
+      "UntitledItemName": "SQLQuery2.sql"
     }
   ],
   "DocumentGroupContainers": [
@@ -46,8 +70,30 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 6,
+          "SelectedChildIndex": 3,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SQLQuery2.sql ",
+              "DocumentMoniker": "C:\\Users\\gathem\\AppData\\Local\\Temp\\~vsmevorezm.sql",
+              "ToolTip": "SQLQuery2.sql *",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-12-08T16:32:19.53Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2 "
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SQLQuery1.sql ",
+              "DocumentMoniker": "C:\\Users\\gathem\\AppData\\Local\\Temp\\~vs3tlgbtbg.sql",
+              "ToolTip": "SQLQuery1.sql *",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-12-08T16:30:38.826Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2 "
+            },
             {
               "$type": "Document",
               "DocumentIndex": 1,
@@ -64,7 +110,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 0,
               "Title": "StudentCourse.cs",
               "DocumentMoniker": "E:\\projects\\dotnet\\New folder (6)\\StudentSystem\\StudentSystem\\Models\\StudentCourse.cs",
               "RelativeDocumentMoniker": "StudentSystem\\Models\\StudentCourse.cs",
@@ -78,7 +124,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 6,
               "Title": "Homework.cs",
               "DocumentMoniker": "E:\\projects\\dotnet\\New folder (6)\\StudentSystem\\StudentSystem\\Models\\Homework.cs",
               "RelativeDocumentMoniker": "StudentSystem\\Models\\Homework.cs",
@@ -92,7 +138,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 5,
               "Title": "Resource.cs",
               "DocumentMoniker": "E:\\projects\\dotnet\\New folder (6)\\StudentSystem\\StudentSystem\\Models\\Resource.cs",
               "RelativeDocumentMoniker": "StudentSystem\\Models\\Resource.cs",
@@ -106,7 +152,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 7,
               "Title": "Course.cs",
               "DocumentMoniker": "E:\\projects\\dotnet\\New folder (6)\\StudentSystem\\StudentSystem\\Models\\Course.cs",
               "RelativeDocumentMoniker": "StudentSystem\\Models\\Course.cs",
@@ -120,13 +166,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "Student.cs",
               "DocumentMoniker": "E:\\projects\\dotnet\\New folder (6)\\StudentSystem\\StudentSystem\\Models\\Student.cs",
               "RelativeDocumentMoniker": "StudentSystem\\Models\\Student.cs",
               "ToolTip": "E:\\projects\\dotnet\\New folder (6)\\StudentSystem\\StudentSystem\\Models\\Student.cs",
               "RelativeToolTip": "StudentSystem\\Models\\Student.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAArAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAYAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-08T14:24:46.034Z",
               "EditorCaption": "",
@@ -134,12 +180,12 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 8,
               "Title": "StudentSystemContext.cs",
               "DocumentMoniker": "E:\\projects\\dotnet\\New folder (6)\\StudentSystem\\StudentSystem\\Data\\StudentSystemContext.cs",
               "RelativeDocumentMoniker": "StudentSystem\\Data\\StudentSystemContext.cs",
-              "ToolTip": "E:\\projects\\dotnet\\New folder (6)\\StudentSystem\\StudentSystem\\Data\\StudentSystemContext.cs*",
-              "RelativeToolTip": "StudentSystem\\Data\\StudentSystemContext.cs*",
+              "ToolTip": "E:\\projects\\dotnet\\New folder (6)\\StudentSystem\\StudentSystem\\Data\\StudentSystemContext.cs",
+              "RelativeToolTip": "StudentSystem\\Data\\StudentSystemContext.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAoAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-08T14:21:52.227Z",
@@ -148,7 +194,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 9,
               "Title": "Enum.cs",
               "DocumentMoniker": "E:\\projects\\dotnet\\New folder (6)\\StudentSystem\\StudentSystem\\Enum\\Enum.cs",
               "RelativeDocumentMoniker": "StudentSystem\\Enum\\Enum.cs",
@@ -157,12 +203,11 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-08T14:21:21.91Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 10,
               "Title": "Program.cs",
               "DocumentMoniker": "E:\\projects\\dotnet\\New folder (6)\\StudentSystem\\StudentSystem\\Program.cs",
               "RelativeDocumentMoniker": "StudentSystem\\Program.cs",
@@ -171,7 +216,6 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-08T14:18:03.009Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             }
           ]
